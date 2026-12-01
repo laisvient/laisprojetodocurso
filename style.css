@@ -518,3 +518,222 @@ footer small {
     }
 }
 
+/* ==========================================
+   BELMORA - SEÇÕES COMPLEMENTARES
+   ========================================== */
+
+
+/* BENEFÍCIOS */
+
+.belmora-extra-benefits {
+  background: #F8F5F0;
+  padding: 70px 7%;
+}
+
+.belmora-extra-heading {
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto 40px;
+}
+
+.belmora-extra-subtitle {
+  display: block;
+  color: #C6A15B;
+  font-size: 12px;
+  letter-spacing: 3px;
+  margin-bottom: 12px;
+}
+
+.belmora-extra-heading h2 {
+  color: #5A4145;
+  font-size: 32px;
+  font-weight: 500;
+  margin-bottom: 18px;
+}
+
+.belmora-extra-heading p {
+  color: #827174;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.belmora-extra-benefits-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.belmora-extra-benefit {
+  background: #FFFFFF;
+  padding: 35px 25px;
+  text-align: center;
+  border-radius: 12px;
+  border: 1px solid #F0E6E1;
+  transition: transform 0.3s ease;
+}
+
+.belmora-extra-benefit:hover {
+  transform: translateY(-5px);
+}
+
+.belmora-extra-icon {
+  display: block;
+  font-size: 32px;
+  color: #C6A15B;
+  margin-bottom: 15px;
+}
+
+.belmora-extra-benefit h3 {
+  color: #5A4145;
+  font-size: 18px;
+  margin-bottom: 12px;
+}
+
+.belmora-extra-benefit p {
+  color: #827174;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+
+/* PERGUNTAS FREQUENTES */
+
+.belmora-extra-faq {
+  background: #F8F5F0;
+  padding: 70px 7%;
+}
+
+.belmora-extra-faq-list {
+  max-width: 800px;
+  margin: auto;
+}
+
+.belmora-extra-faq-list details {
+  background: #FFFFFF;
+  border: 1px solid #EDE2DD;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  padding: 20px 25px;
+}
+
+.belmora-extra-faq-list summary {
+  color: #5A4145;
+  font-weight: 600;
+  cursor: pointer;
+  list-style: none;
+  position: relative;
+  padding-right: 25px;
+}
+
+.belmora-extra-faq-list summary::-webkit-details-marker {
+  display: none;
+}
+
+.belmora-extra-faq-list summary::after {
+  content: "+";
+  color: #C6A15B;
+  font-size: 22px;
+  position: absolute;
+  right: 0;
+  top: -5px;
+}
+
+.belmora-extra-faq-list details[open] summary::after {
+  content: "−";
+}
+
+.belmora-extra-faq-list details p {
+  color: #827174;
+  font-size: 14px;
+  line-height: 1.8;
+  margin-top: 15px;
+}
+
+
+/* CHAMADA FINAL */
+
+.belmora-extra-final {
+  background: #D8A0A6;
+  text-align: center;
+  color: #FFFFFF;
+  padding: 70px 7%;
+}
+
+.belmora-extra-final-symbol {
+  display: block;
+  font-size: 35px;
+  color: #F8F5F0;
+  margin-bottom: 15px;
+}
+
+.belmora-extra-final h2 {
+  color: #FFFFFF;
+  font-size: 32px;
+  margin-bottom: 18px;
+}
+
+.belmora-extra-final p {
+  color: #FFFFFF;
+  font-size: 15px;
+  line-height: 1.8;
+  margin-bottom: 30px;
+}
+
+.belmora-extra-whatsapp {
+  display: inline-block;
+  background: #FFFFFF;
+  color: #5A4145;
+  text-decoration: none;
+  padding: 15px 30px;
+  border-radius: 30px;
+  font-size: 14px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.belmora-extra-whatsapp:hover {
+  background: #F8F5F0;
+  transform: translateY(-3px);
+}
+
+.belmora-extra-final-note {
+  display: block;
+  color: #FFFFFF;
+  font-size: 12px;
+  letter-spacing: 1px;
+  margin-top: 25px;
+}
+
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 768px) {
+
+  .belmora-extra-benefits,
+  .belmora-extra-faq,
+  .belmora-extra-final {
+    padding: 50px 6%;
+  }
+
+  .belmora-extra-benefits-grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .belmora-extra-benefit {
+    padding: 30px 20px;
+  }
+
+  .belmora-extra-faq-list details {
+    padding: 18px;
+  }
+
+  .belmora-extra-whatsapp {
+    width: 100%;
+    max-width: 320px;
+  }
+
+}
+
